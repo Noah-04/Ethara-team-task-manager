@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: projectflow-postgres
+    environment:
+      POSTGRES_USER: projectflow
+      POSTGRES_PASSWORD: projectflow
+      POSTGRES_DB: projectflow
+    ports:
+      - "5432:5432"
+    volumes:
+      - projectflow_postgres_data:/var/lib/postgresql/data
+
+volumes:
+  projectflow_postgres_data:
