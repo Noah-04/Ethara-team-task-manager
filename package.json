@@ -13,7 +13,7 @@
     "start": "node dist/server/index.js",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
-    "railway:migrate": "prisma migrate deploy",
+    "railway:migrate": "node scripts/migrate-with-retry.mjs",
     "postinstall": "prisma generate"
   },
   "dependencies": {
